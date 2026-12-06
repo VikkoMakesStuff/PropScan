@@ -9,7 +9,7 @@
 Last year, we saw the release of a new service named ReflectionService, that allows one to fetch every property, method, and event from a class.
 
 As useful as it may be, I quickly noticed that using it wasn't always convenient, mostly due to the following:
-- **It fetchs EVERYTHING:** :GetPropertiesOfClass() will return many properties, including some that are deprecated, hidden, or simply not functional. This is an extra challenge to handle in code, and that can cause errors.
+- **It fetches EVERYTHING:** :GetPropertiesOfClass() will return many properties, including some that are deprecated, hidden, or simply not functional. This is an extra challenge to handle in code, and that can cause errors.
 - **It returns more than you need:** ReflectionService will return much information about your properties, that you might not need. So if you just want to get a part's properties, then you'll end up having to write many lines of code for such a simple thing.
 - **Low reusability potential:** this service only grants you a few methods, that you would call many times to know one single thing (such as whether a property awaits a ContentId). This is really likely to create a lot of lag.
 
